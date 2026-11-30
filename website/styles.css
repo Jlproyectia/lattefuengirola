@@ -42,3 +42,10 @@
 .reel-trigger[hidden],.reel-inline-video[hidden],.reel-error[hidden]{display:none}
 .reel-error{position:absolute;z-index:2;bottom:40px;left:8px;right:8px;padding:8px;background:#301b0eee;font-size:12px;text-align:center;pointer-events:none}
 .reel-trigger:focus-visible,.reel-inline-video:focus-visible{outline:2px solid #eed3ae;outline-offset:-4px}
+/* A continuous espresso palette across the homepage. */
+:root{--latte-background:#302013;--latte-surface:#493222;--latte-cream:#f8efdf;--latte-accent:#d8bc96}
+body,.moments,.moments-footer,.reels-section{background:var(--latte-background);color:var(--latte-cream)}
+.moments>h2{padding:40px 20px}
+.moments-footer{padding-top:30px;padding-bottom:34px}
+.reels-section{padding-top:46px;padding-bottom:45px}
+.moment:after{background:linear-gradient(transparent 48%,#30201388 70%,#302013 100%)}

@@ -1,45 +1,15 @@
-.reviews-section{background:radial-gradient(ellipse at 66% 43%,#482713 0%,#30180c 66%,#281409 100%);color:#f8efdf;padding:90px max(26px,calc((100% - 1320px)/2)) 26px;overflow:hidden}
-.reviews-layout{display:grid;grid-template-columns:.95fr 2fr;gap:44px;align-items:center}
-.reviews-brand{font-size:15px;letter-spacing:.28em;font-weight:400;margin:0 0 35px}
-.reviews-intro h2{font:400 clamp(43px,4.6vw,70px)/1.04 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;margin:0}
-.reviews-rule{display:block;width:142px;height:2px;background:#dcb684;margin-top:32px}
-.reviews-source{display:block;font-size:12px;color:#d8bc96;margin-top:22px;line-height:1.5}
-.reviews-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:center;min-height:440px;padding:14px 1px}
-.review-card{display:flex;flex-direction:column;min-width:0;height:396px;border:1px solid #d7ae7d;border-radius:20px;padding:24px 22px 22px;background:transparent}
-.review-card:nth-child(2){height:428px;border:2px solid #d7ae7d;background:#d0a77612;padding-top:30px}
-.review-quote-mark{font:400 60px/.75 'Cormorant Garamond',Georgia,serif;height:41px;margin:0 0 8px}
-.review-quote{font:italic 400 clamp(21px,1.9vw,29px)/1.18 'Cormorant Garamond',Georgia,serif;margin:0;white-space:pre-line;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
-.review-read-more{align-self:flex-start;font-size:11px;padding:5px 0;margin-top:6px;background:none;border:0;border-bottom:1px solid #a6815c;color:#ddbd97}
-.review-stars{color:#d8af7a;font-size:23px;letter-spacing:2px;line-height:1.1}
-.review-card .review-stars{margin-top:auto;padding-top:18px;margin-bottom:22px}
-.review-person{display:flex;align-items:center;gap:12px;min-height:40px}
-.review-avatar{flex:none;display:grid;place-items:center;width:40px;height:40px;background:#656037;border-radius:50%;font:400 20px 'Cormorant Garamond',Georgia,serif}
-.review-person-name{font-size:13px;font-weight:400;line-height:1.3;overflow-wrap:anywhere}
-.review-person-name:hover{text-decoration:underline}
-.reviews-controls{display:flex;gap:25px;align-items:center;justify-content:center;margin:24px auto 0;max-width:620px}
-.reviews-controls>button{border:0;background:none;font-size:38px;font-weight:300;width:48px;height:44px;line-height:1;padding:0}
-.reviews-controls>button:hover{color:#d8af7a}
-.reviews-progress{flex:1;position:relative;display:flex;align-items:center;min-width:0;height:44px}
-#reviews-position{width:100%;appearance:none;background:#91643c;height:2px;margin:0;cursor:pointer;accent-color:#e7be8c}
-#reviews-position::-webkit-slider-thumb{appearance:none;width:56px;height:5px;background:#e7be8c;border-radius:10px}
-#reviews-position::-moz-range-thumb{width:56px;height:5px;background:#e7be8c;border:0;border-radius:10px}
-#reviews-count{position:absolute;top:35px;left:0;right:0;text-align:center;color:#c6a682;font-size:10px;letter-spacing:.12em}
-.reviews-attribution{text-align:right;font-size:10px;color:#b79674;margin:58px 0 0}
-.review-dialog{max-height:85svh;overflow-y:auto;padding:42px;width:min(640px,calc(100% - 32px))}
-.review-dialog h2{font-size:38px;margin:18px 0}
-.review-close{position:absolute;top:8px;right:14px;background:none;border:0;font-size:32px}
-#review-full-text{white-space:pre-line;font-size:18px;overflow-wrap:anywhere}
-#review-date,#review-profile{font-size:13px;color:#d8bc96}
-@media(min-width:1550px){.reviews-layout{gap:50px}}
-@media(max-width:1100px){.reviews-section{padding:64px 24px 24px}.reviews-layout{grid-template-columns:1fr;gap:30px}.reviews-intro{display:grid;grid-template-columns:1fr auto;align-items:center}.reviews-brand{grid-column:1/-1;margin-bottom:18px}.reviews-intro h2{font-size:48px}.reviews-intro h2 br{display:none}.reviews-intro h2 br:after{content:' '}.reviews-rule{display:none}.reviews-source{margin:0 0 0 24px}.reviews-cards{min-height:410px}.review-card{height:370px}.review-card:nth-child(2){height:402px}.review-quote{font-size:27px}}
-@media(max-width:650px){.reviews-section{padding:45px 20px 22px}.reviews-layout{gap:25px}.reviews-intro{display:block}.reviews-brand{font-size:11px;margin-bottom:20px}.reviews-intro h2{font-size:49px;max-width:300px}.reviews-intro h2 br{display:block}.reviews-source{margin:20px 0 0}.reviews-cards{display:block;min-height:0;padding:0 4px}.review-card{display:none}.review-card:nth-child(2){display:flex;height:388px;padding:28px;border-radius:20px}.review-quote{font-size:30px}.review-stars{font-size:24px}.review-person-name{font-size:14px}.reviews-controls{margin-top:18px;gap:20px}.reviews-attribution{text-align:left;font-size:9px;margin-top:42px}.review-dialog{padding:32px 23px}}
-@media(prefers-reduced-motion:reduce){.reviews-section *{scroll-behavior:auto}}
-/* Keep complete text lines and a consistent author baseline. */
-.review-card{height:428px}
-.review-card:nth-child(2){height:460px}
-.review-quote-mark{flex-shrink:0;height:32px;font-size:50px}
-.review-quote{flex-shrink:0;font-size:24px;line-height:1.15;-webkit-line-clamp:5}
-.review-read-more,.review-stars,.review-person{flex-shrink:0}
-.review-card .review-stars{padding-top:14px;margin-bottom:18px}
-@media(max-width:1100px) and (min-width:651px){.reviews-intro{display:block}.reviews-source{margin:18px 0 0}.review-quote{font-size:24px}}
-@media(max-width:650px){.review-card:nth-child(2){height:428px}.review-quote{font-size:27px;-webkit-line-clamp:4}}
+.reviews-section{background:var(--latte-background,#302013);color:#f8efdf;padding:65px 0 28px;overflow:hidden;text-align:center}
+.reviews-intro{padding:0 20px}.reviews-brand{font-size:12px;letter-spacing:.23em;color:#d8bc96;margin:0 0 24px}.reviews-intro h2{font:400 clamp(40px,4.3vw,62px)/1.08 'Cormorant Garamond',Georgia,serif;margin:0}.reviews-intro h2 em{font-weight:400;color:#d8bc96}
+.reviews-source{display:flex;justify-content:center;align-items:center;gap:22px;margin:30px auto 40px;font-size:16px;color:#cfb99e}.reviews-source strong{font-size:32px;font-weight:500}.review-summary-stars{font-size:25px;letter-spacing:5px;color:#d8bc96}.reviews-source>span:last-child{border-left:1px solid #d8bc9644;padding-left:22px}
+.reviews-cards{--card-width:min(600px,66vw);--step:calc(var(--card-width) + 24px);position:relative;height:455px;touch-action:pan-y}
+.review-card{position:absolute;left:50%;top:0;width:var(--card-width);height:440px;padding:30px 42px;display:flex;align-items:center;flex-direction:column;justify-content:center;border:1px solid #d8bc9645;border-radius:25px;background:#493222;transform:translateX(calc(-50% + var(--offset)*var(--step))) scale(.9);opacity:.42;will-change:transform,opacity}
+.review-card[data-active=true]{transform:translateX(calc(-50% + var(--offset)*var(--step))) scale(1);opacity:1;border-color:#d8bc9680;background:#503827}
+.is-moving .review-card{transition:transform .62s cubic-bezier(.22,.68,.15,1),opacity .62s,background .62s}
+.review-stars{font-size:25px;letter-spacing:5px;color:#d8bc96;line-height:1.2}.review-card .review-stars{margin:0 0 24px}
+.review-quote{font:italic 400 clamp(24px,2.4vw,32px)/1.25 'Cormorant Garamond',Georgia,serif;margin:0 0 20px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;flex-shrink:0}
+.review-read-more{font-size:13px;color:#d8bc96;border:0;border-bottom:1px solid #bca083;background:none;padding:0 0 3px}
+.review-person{display:flex;flex-direction:column;align-items:center;gap:7px;margin-top:22px}.review-person:before{content:'';width:50px;height:1px;background:#bd9870;margin-bottom:8px}.review-person-name{font-size:14px;text-decoration:underline;text-underline-offset:4px}.review-card-date{font-size:11px;color:#c7ad90}
+.reviews-controls{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:12px}.reviews-controls>button{border:1px solid #b4977390;border-radius:50%;width:48px;height:48px;background:transparent;font-size:28px;transition:background .2s}.reviews-controls>button:hover{background:#503827}.reviews-progress{display:none}.reviews-attribution{font-size:10px;color:#baa182;margin:35px 20px 0}
+.review-dialog{text-align:left;max-height:85svh;overflow-y:auto;padding:42px;width:min(640px,calc(100% - 32px));border-radius:20px}.review-dialog h2{font-size:38px;margin:18px 0}.review-close{position:absolute;top:8px;right:14px;background:none;border:0;font-size:32px}#review-full-text{white-space:pre-line;font-size:18px;overflow-wrap:anywhere}#review-date,#review-profile{font-size:13px;color:#d8bc96}
+@media(max-width:650px){.reviews-section{padding-top:44px}.reviews-source{gap:12px;flex-wrap:wrap;margin:25px 20px 30px;font-size:13px}.reviews-source strong{font-size:27px}.review-summary-stars{font-size:20px}.reviews-source>span:last-child{padding-left:12px}.reviews-cards{--card-width:84vw;--step:calc(var(--card-width) + 12px);height:420px}.review-card{height:405px;padding:25px 24px;border-radius:22px}.review-quote{font-size:26px}.review-card .review-stars{margin-bottom:20px}.review-dialog{padding:32px 23px}}
+@media(prefers-reduced-motion:reduce){.is-moving .review-card{transition:none}}
