@@ -7,7 +7,7 @@ for(const name of files)fs.copyFileSync(path.join(__dirname,'website',name),path
 function copyAssets(source,target){
   fs.mkdirSync(target,{recursive:true});
   for(const entry of fs.readdirSync(source,{withFileTypes:true})){
-    if(entry.isDirectory()){copyAssets(path.join(source,entry.name),path.join(target,entry.name));continue;}
+    if(entry.isDirectory()){if(entry.name==='raw')continue;copyAssets(path.join(source,entry.name),path.join(target,entry.name));continue;}
     if(!/\.(webp|jpg|svg|woff2|css|mp4)$/.test(entry.name)&&entry.name!=='hero.png')continue;
     if(/-0\.mp4$/.test(entry.name))continue;
     fs.copyFileSync(path.join(source,entry.name),path.join(target,entry.name));
