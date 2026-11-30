@@ -3,7 +3,7 @@
   if(!section)return;
   const cards=document.querySelector('#reviews-cards'),position=document.querySelector('#reviews-position'),count=document.querySelector('#reviews-count');
   const dialog=document.querySelector('#review-dialog');
-  let entries=[],current=0,opener,moving=false;
+  let businessUrl="",entries=[],current=0,opener,moving=false;
   const reduced=matchMedia("(prefers-reduced-motion: reduce)");
   const initials=name=>name.trim().split(/\s+/).slice(0,2).map(s=>Array.from(s)[0]).join('').toUpperCase();
   function stars(element,rating){element.textContent='★'.repeat(rating)+'☆'.repeat(5-rating);element.setAttribute('aria-label',rating+' de 5 estrellas');}
@@ -12,7 +12,7 @@
     stars(document.querySelector('#review-dialog-stars'),review.rating);
     const text=document.querySelector('#review-full-text');text.textContent=review.text||'Este cliente dejó una valoración sin comentario.';text.lang=review.language||'es';
     document.querySelector('#review-date').textContent=review.date+' · Publicada en Google Maps';
-    document.querySelector('#review-profile').href=review.profile;dialog.showModal();
+    document.querySelector('#review-profile').href=businessUrl;dialog.showModal();
   }
   function render(){
     cards.replaceChildren();
@@ -31,7 +31,7 @@
       const rating=document.createElement('div');rating.className='review-stars';stars(rating,review.rating);card.prepend(rating);
       const person=document.createElement('div');person.className='review-person';
       const avatar=document.createElement('span');avatar.className='review-avatar';avatar.textContent=initials(review.name);avatar.setAttribute('aria-hidden','true');
-      const name=document.createElement('a');name.className='review-person-name';name.textContent=review.name;name.href=review.profile;name.target='_blank';name.rel='noopener noreferrer';person.append(name);const date=document.createElement('span');date.className='review-card-date';date.textContent=review.date+' · Google Maps';person.append(date);card.append(person);cards.append(card);
+      const name=document.createElement('a');name.className='review-person-name';name.textContent=review.name;name.href=businessUrl;name.target='_blank';name.rel='noopener noreferrer';person.append(name);const date=document.createElement('span');date.className='review-card-date';date.textContent=review.date+' · Google Maps';person.append(date);card.append(person);cards.append(card);
     });
     position.value=current;position.setAttribute('aria-valuetext','Reseña '+(current+1)+' de '+entries.length);count.textContent=(current+1)+' / '+entries.length;
   }
@@ -47,7 +47,7 @@
   dialog.addEventListener('close',()=>opener?.focus());
   dialog.addEventListener('click',event=>{if(event.target===dialog){const b=dialog.getBoundingClientRect();if(event.clientX<b.left||event.clientX>b.right||event.clientY<b.top||event.clientY>b.bottom)dialog.close();}});
   try{
-    const response=await fetch('reviews-data.json');if(!response.ok)throw Error('No data');const data=await response.json();entries=data.reviews;
+    const response=await fetch('reviews-data.json');if(!response.ok)throw Error('No data');const data=await response.json();entries=data.reviews;businessUrl=data.sourceUrl;
     document.querySelector('#reviews-source').href=data.sourceUrl;position.max=entries.length-1;current=1;render();
     document.querySelector('#reviews-prev').addEventListener('click',()=>move(-1));
     document.querySelector('#reviews-next').addEventListener('click',()=>move(1));

@@ -59,3 +59,4 @@ body,.moments,.moments-footer,.reels-section{background:var(--latte-background);
 html{scroll-padding-top:100px}
 @media(max-width:650px){.scroll-header{height:114px;padding:9px 18px 10px;grid-template-columns:1fr 1fr;gap:8px 12px}.scroll-brand{grid-row:1;grid-column:1/-1;width:105px}.scroll-brand img{width:105px}.scroll-brand .instagram-link{left:calc(100% + 12px)}.scroll-menu,.scroll-directions{grid-row:2;justify-self:stretch;min-height:38px;font-size:14px;padding:0 12px}.scroll-menu{grid-column:1}.scroll-directions{grid-column:2}html{scroll-padding-top:130px}}
 .scroll-header{background:#302013;backdrop-filter:none}
+.ui-arrow{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.18em;flex-shrink:0}.reviews-controls>button{display:grid;place-items:center}.reviews-controls .ui-arrow{width:25px;height:25px}

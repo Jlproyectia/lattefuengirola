@@ -23,3 +23,4 @@
 /* Optical centering corrects subjects positioned off-center in the source photo. */
 .product-image{overflow:hidden}.product .product-image img{transform:translateX(var(--image-shift,0%)) scale(var(--image-scale,1));transform-origin:center center;object-position:50% 50%;margin-inline:auto}
 .brand-group .instagram-link{order:2}.brand-group .menu-brand{order:1}
+.ui-arrow{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.18em;flex-shrink:0}
