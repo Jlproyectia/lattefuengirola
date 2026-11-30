@@ -1,105 +1,32 @@
 (() => {
-  const track = document.querySelector('#reels-track');
-  if (!track) return;
-  const cards = [...track.querySelectorAll('.reel-card')];
-  const dots = document.querySelector('.reels-dots');
-  const count = document.querySelector('#reels-count');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let stops = [], page = 0;
-  function update() {
-    page = stops.reduce((best, stop, i) => Math.abs(stop - track.scrollLeft) < Math.abs(stops[best] - track.scrollLeft) ? i : best, 0);
-    [...dots.children].forEach((dot, i) => dot.setAttribute('aria-pressed', String(i === page)));
-    const bounds = track.getBoundingClientRect();
-    const visible = cards.map((card, i) => ({ i, rect: card.getBoundingClientRect() })).filter(({ rect }) => rect.left >= bounds.left - 2 && rect.right <= bounds.right + 2);
-    if (visible.length) count.textContent = `${visible[0].i + 1}–${visible.at(-1).i + 1} / ${cards.length}`;
-  }
-  function go(index) {
-    const target = (index + stops.length) % stops.length;
-    track.scrollTo({ left: stops[target], behavior: reduced.matches ? 'instant' : 'smooth' });
-  }
-  function layout() {
-    const step = cards[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(track).gap) || 0);
-    const perPage = Math.max(1, Math.floor((track.clientWidth + 12) / step));
-    const max = Math.max(0, track.scrollWidth - track.clientWidth);
-    stops = [0];
-    for (let x = perPage * step; x < max - 2; x += perPage * step) stops.push(x);
-    if (max > 2) stops.push(max);
-    dots.replaceChildren();
-    stops.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', `Mostrar grupo ${i + 1} de Reels`);
-      dot.addEventListener('click', () => go(i));
-      dots.append(dot);
-    });
-    update();
-  }
-  document.querySelector('#reels-prev').addEventListener('click', () => go(page - 1));
-  document.querySelector('#reels-next').addEventListener('click', () => go(page + 1));
-  track.addEventListener('scroll', update, { passive: true });
-  track.addEventListener('keydown', event => {
-    if (event.target.tagName === 'VIDEO') return;
-    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
-      event.preventDefault();go(page + (event.key === 'ArrowRight' ? 1 : -1));
-    }
-  });
-  new ResizeObserver(layout).observe(track);
-  const videos = [];
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => { if (!entry.isIntersecting) entry.target.querySelector('video')?.pause(); });
-  }, { threshold: 0.5 });
-  cards.forEach((card, index) => {
-    const trigger = card.querySelector('.reel-trigger');
-    const video = document.createElement('video');
-    video.className = 'reel-inline-video';
-    video.controls = true;
-    video.playsInline = true;
-    video.preload = 'none';
-    video.tabIndex = 0;
-    video.setAttribute('aria-label', 'Reel ' + (index + 1) + ' de Latte Brew Lab');
-    video.setAttribute('controlslist', 'nofullscreen noremoteplayback');
-    video.disablePictureInPicture = true;
-    video.poster = card.querySelector('img').src;
-    video.hidden = true;
-    const message = document.createElement('span');
-    message.className = 'reel-error';
-    message.setAttribute('role', 'status');
-    message.hidden = true;
-    card.append(video, message);
-    videos.push(video);
-    observer.observe(card);
-    trigger.addEventListener('click', () => {
-      videos.forEach(other => { if (other !== video) other.pause(); });
-      message.hidden = true;
-      if (!video.getAttribute('src')) video.src = card.dataset.video;
-      trigger.hidden = true;
-      video.hidden = false;
-      video.focus({ preventScroll: true });
-      video.play().catch(() => {
-        message.textContent = 'Pulsa play para reproducir.';
-        message.hidden = false;
-      });
-    });
-    video.addEventListener('play', () => {
-      message.hidden = true;
-      videos.forEach(other => { if (other !== video) other.pause(); });
-    });
-    video.addEventListener('ended', () => {
-      video.hidden = true;
-      trigger.hidden = false;
-      video.currentTime = 0;
-      if (document.activeElement === video) trigger.focus({ preventScroll: true });
-    });
-    video.addEventListener('error', () => {
-      video.hidden = true;
-      trigger.hidden = false;
-      video.removeAttribute('src');
-      message.textContent = 'No se ha podido cargar. Pulsa para reintentar.';
-      message.hidden = false;
-    });
-  });
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) videos.forEach(video => video.pause());
-  });
-  layout();
+ const track=document.querySelector('#reels-track');if(!track)return;
+ const cards=[...track.querySelectorAll('.reel-card')],dots=document.querySelector('.reels-dots');
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ let stops=[],page=0;
+ function update(){page=stops.reduce((best,x,i)=>Math.abs(x-track.scrollLeft)<Math.abs(stops[best]-track.scrollLeft)?i:best,0);[...dots.children].forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===page)));}
+ function go(i){track.scrollTo({left:stops[(i+stops.length)%stops.length],behavior:reduced.matches?'instant':'smooth'});}
+ function layout(){const step=cards[0].getBoundingClientRect().width+(parseFloat(getComputedStyle(track).gap)||0),max=Math.max(0,track.scrollWidth-track.clientWidth);stops=[0];for(let x=step;x<max-2;x+=step)stops.push(x);if(max>2)stops.push(max);dots.replaceChildren();stops.forEach((_,i)=>{const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',`Mostrar Reel ${i+1}`);dot.addEventListener('click',()=>go(i));dots.append(dot);});update();}
+ document.querySelector('#reels-prev').addEventListener('click',()=>go(page-1));document.querySelector('#reels-next').addEventListener('click',()=>go(page+1));
+ track.addEventListener('scroll',update,{passive:true});track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(page+(e.key==='ArrowRight'?1:-1));}});new ResizeObserver(layout).observe(track);
+ const icons={play:'<path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none"/>',pause:'<path d="M9 5v14M16 5v14" stroke-width="3"/>',muted:'<path d="M11 5 6 9H3v6h3l5 4Z"/><path d="m16 9 6 6m0-6-6 6"/>',sound:'<path d="M11 5 6 9H3v6h3l5 4Z"/><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>'};
+ const svg=type=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[type]}</svg>`;
+ const states=[];
+ function play(state){if(document.hidden||state.userPaused||!state.visible)return;state.video.play().catch(()=>{});}
+ cards.forEach((card,i)=>{
+  const trigger=card.querySelector('.reel-trigger'),poster=card.querySelector('img');
+  trigger.hidden=true;trigger.replaceChildren();trigger.classList.add('reel-retry');trigger.textContent='Reintentar vídeo';trigger.setAttribute('aria-label',`Reintentar Reel ${i+1}`);
+  const video=document.createElement('video');video.className='reel-inline-video';video.playsInline=true;video.muted=true;video.defaultMuted=true;video.loop=true;video.preload='metadata';video.poster=poster.src;video.src=card.dataset.video;video.setAttribute('aria-label',`Reel ${i+1} de Latte Brew Lab`);video.setAttribute('playsinline','');video.setAttribute('muted','');
+  const state={video,trigger,visible:false,userPaused:false};states.push(state);
+  const controls=document.createElement('div');controls.className='reel-video-controls';
+  const sound=document.createElement('button');sound.type='button';
+  const sync=()=>{sound.innerHTML=svg(video.muted?'muted':'sound');sound.setAttribute('aria-label',`${video.muted?'Activar':'Silenciar'} sonido del Reel ${i+1}`);};
+  sound.addEventListener('click',()=>{const mute=!video.muted;states.forEach(s=>s.video.muted=true);video.muted=mute;sync();});
+  trigger.addEventListener('click',()=>{state.userPaused=false;if(video.error)video.load();video.play().catch(()=>{trigger.textContent='Reintentar vídeo';trigger.hidden=false;});});
+  video.addEventListener('playing',()=>{trigger.hidden=true;sync();});video.addEventListener('pause',sync);video.addEventListener('volumechange',sync);video.addEventListener('error',()=>{trigger.hidden=false;trigger.textContent='Reintentar vídeo';});
+  controls.append(sound);card.append(video,controls);sync();
+ });
+ const nearby=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){states[cards.indexOf(entry.target)].video.preload='auto';nearby.unobserve(entry.target);}}),{rootMargin:'700px 250px'});
+ const visibility=new IntersectionObserver(entries=>entries.forEach(entry=>{const state=states[cards.indexOf(entry.target)];state.visible=entry.isIntersecting&&entry.intersectionRatio>=.45;if(state.visible)play(state);else {state.video.pause();state.video.muted=true;}}),{threshold:[0,.45]});
+ cards.forEach(card=>{nearby.observe(card);visibility.observe(card);});
+ document.addEventListener('visibilitychange',()=>states.forEach(s=>document.hidden?s.video.pause():play(s)));layout();
 })();
