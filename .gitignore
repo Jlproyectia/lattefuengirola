@@ -1,0 +1,12 @@
+/output/
+/dist/
+/.vercel/
+node_modules/
+.env*
+*.log
+/website/designs*/
+/website/propuestas*.html
+/website/*-images.cjs
+/website/assets/products-hq/*.png
+/website/assets/reels/*-0.mp4
+/website/.vercel/

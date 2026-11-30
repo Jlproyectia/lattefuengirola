@@ -1,0 +1,653 @@
+{
+  "source": "https://www.ubereats.com/es/store/latte-brew-lab/fx3VUE4hR5qBBYb7QvzYIA",
+  "retrieved": "2026-11-28",
+  "categories": [
+    {
+      "category": "Cloud Matchas",
+      "items": [
+        {
+          "name": "Coconut Cloud Matcha",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/8d81e81b55aa41de6207997ec645de30.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/8d81e81b55aa41de6207997ec645de30/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/8d81e81b55aa41de6207997ec645de30.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 9
+        },
+        {
+          "name": "Strawberry Cloud Matcha",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/cd96df01ed5f077a220054f8f2fb7d91.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/cd96df01ed5f077a220054f8f2fb7d91/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/cd96df01ed5f077a220054f8f2fb7d91.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 6
+        },
+        {
+          "name": "Mango Cloud Matcha",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/408ac2edaaa6d4fc9b2f8c0a2d29e0a1.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/408ac2edaaa6d4fc9b2f8c0a2d29e0a1/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/408ac2edaaa6d4fc9b2f8c0a2d29e0a1.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Lavender Cloud Matcha",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/c30d0fcf50df16ff3ec553c11d26026f.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/c30d0fcf50df16ff3ec553c11d26026f/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/c30d0fcf50df16ff3ec553c11d26026f.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Lattes Especiales",
+      "items": [
+        {
+          "name": "Pistacho Latte",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/6bb70dca1d5c82c46e658ce73e0ff20f.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/6bb70dca1d5c82c46e658ce73e0ff20f/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/6bb70dca1d5c82c46e658ce73e0ff20f.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 3
+        },
+        {
+          "name": "Caramel Latte",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/0011e1145c01b93e64b4f1f476b471d2.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/0011e1145c01b93e64b4f1f476b471d2/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/0011e1145c01b93e64b4f1f476b471d2.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 7
+        },
+        {
+          "name": "Vainilla Latte",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/eef30f9251205661f024a9882ffbca1a.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/eef30f9251205661f024a9882ffbca1a/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/eef30f9251205661f024a9882ffbca1a.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 9
+        },
+        {
+          "name": "White Mocha",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/c94f918f26ba3ca0bc75e6f32f4c65a3.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/c94f918f26ba3ca0bc75e6f32f4c65a3/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/c94f918f26ba3ca0bc75e6f32f4c65a3.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 4
+        },
+        {
+          "name": "Golden Latte",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/61fe15467048f00a90606fb5c915dc11.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/61fe15467048f00a90606fb5c915dc11/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/61fe15467048f00a90606fb5c915dc11.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 8
+        },
+        {
+          "name": "Chai Latte",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/a4012bcc537b659380bb1cc8dccab98a.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/a4012bcc537b659380bb1cc8dccab98a/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/a4012bcc537b659380bb1cc8dccab98a.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 10
+        }
+      ]
+    },
+    {
+      "category": "Bowls",
+      "items": [
+        {
+          "name": "Yogur Bowl",
+          "price": "8,70 €",
+          "description": "Yogurt con granola, plátano, arándanos y uvas más pistacho picado.",
+          "image": "assets/products-hq/be016900913e4b2f2b0250561b4cb916.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/be016900913e4b2f2b0250561b4cb916/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/be016900913e4b2f2b0250561b4cb916.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Bowl de Chía Pudding",
+          "price": "6,80 €",
+          "description": "Chía pudding con mango y coco en escama.",
+          "image": "assets/products-hq/f51828b25174cb6d14d00a23a30f85f0.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/f51828b25174cb6d14d00a23a30f85f0/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/f51828b25174cb6d14d00a23a30f85f0.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Bowl de Porridge de Avena",
+          "price": "9,10 €",
+          "description": "Porridge de avena, plátano con chocolate 72%, arándano y crema de cacahuete.",
+          "image": "assets/products-hq/c40945b2c0861470b0a6f4bd31aa58f3.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/c40945b2c0861470b0a6f4bd31aa58f3/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/c40945b2c0861470b0a6f4bd31aa58f3.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Sándwiches Gourmet",
+      "items": [
+        {
+          "name": "Sándwich Mixto Supreme",
+          "price": "9,50 €",
+          "description": "Brioche, pavo, quesos y mayonesa trufada.",
+          "image": "assets/products-hq/10fb598794bb95abbba8b89102cb96a1.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/10fb598794bb95abbba8b89102cb96a1/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/10fb598794bb95abbba8b89102cb96a1.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Sándwich Serrano Toast",
+          "price": "10,95 €",
+          "description": "Jamón serrano, mozzarella y rúcula.",
+          "image": "assets/products-hq/c8a53ff19c1e6fb1c1b609862d9f869f.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/c8a53ff19c1e6fb1c1b609862d9f869f/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/c8a53ff19c1e6fb1c1b609862d9f869f.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Sándwich Tuna Protein",
+          "price": "12,60 €",
+          "description": "Atún, huevo, espinaca y tomate.",
+          "image": "assets/products-hq/7c4aa73116eff2e97e39dbafd7192654.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/7c4aa73116eff2e97e39dbafd7192654/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/7c4aa73116eff2e97e39dbafd7192654.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": -3
+        },
+        {
+          "name": "Sándwich Pesto Chicken",
+          "price": "13,50 €",
+          "description": "Pollo, pesto, mozzarella y rúcula.",
+          "image": "assets/products-hq/48280db95fd6fd5cd16ad4d0f893bd6b.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/48280db95fd6fd5cd16ad4d0f893bd6b/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/48280db95fd6fd5cd16ad4d0f893bd6b.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Sándwich Green Veggie",
+          "price": "9,50 €",
+          "description": "Hummus, verduras, aguacate y feta.",
+          "image": "assets/products-hq/b5a74c79241e75ec54d98ba7a598b080.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/b5a74c79241e75ec54d98ba7a598b080/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/b5a74c79241e75ec54d98ba7a598b080.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Croissant Salados",
+      "items": [
+        {
+          "name": "Croissant Nordic Salmón",
+          "price": "14,90 €",
+          "description": "Salmón, queso crema, aguacate y rúcula.",
+          "image": "assets/products-hq/9b8e191eee48c698a5155aec5cdad72c.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/9b8e191eee48c698a5155aec5cdad72c/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/9b8e191eee48c698a5155aec5cdad72c.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Croissant Turkey Truffle",
+          "price": "12,60 €",
+          "description": "Pavo, gouda, huevo y mayonesa trufada.",
+          "image": "assets/products-hq/3777176afbd532addf94b5d8134ac2bf.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/3777176afbd532addf94b5d8134ac2bf/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/3777176afbd532addf94b5d8134ac2bf.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Croissant de Jamón y Mantequilla",
+          "price": "4,50 €",
+          "description": "",
+          "image": "assets/products-hq/81066aab9e15fa40d0fd08ea642934b7.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/81066aab9e15fa40d0fd08ea642934b7/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/81066aab9e15fa40d0fd08ea642934b7.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 2
+        }
+      ]
+    },
+    {
+      "category": "Croissants Dulces",
+      "items": [
+        {
+          "name": "Croissant",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/e8b4149d7958fa336b71937df1df30f2.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/e8b4149d7958fa336b71937df1df30f2/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/e8b4149d7958fa336b71937df1df30f2.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Croissant de Mermelada y Mantequilla",
+          "price": "5,20 €",
+          "description": "",
+          "image": "assets/products-hq/34a89fb64f0e3481a7e35240f61ac5b1.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/34a89fb64f0e3481a7e35240f61ac5b1/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/34a89fb64f0e3481a7e35240f61ac5b1.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 3
+        },
+        {
+          "name": "Croissant de Pistacho",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/8f4d670b14a5726c033a1af44e08ebbb.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/8f4d670b14a5726c033a1af44e08ebbb/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/8f4d670b14a5726c033a1af44e08ebbb.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Croissant de Nutella",
+          "price": "6,35 €",
+          "description": "",
+          "image": "assets/products-hq/70bc8d43ecd3d184a4ed3c41be079439.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/70bc8d43ecd3d184a4ed3c41be079439/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/70bc8d43ecd3d184a4ed3c41be079439.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 3
+        },
+        {
+          "name": "Croissant de Frutos Rojos",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/97127857265ec34cf88a91367cdd566c.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/97127857265ec34cf88a91367cdd566c/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/97127857265ec34cf88a91367cdd566c.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 2
+        },
+        {
+          "name": "Croissant de Ruibarbo",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/a2246628202529c00b810fd95a3f3196.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/a2246628202529c00b810fd95a3f3196/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/a2246628202529c00b810fd95a3f3196.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Croissant de Limón",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/782e4ea3185c0ba6d3156ec66c6503da.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/782e4ea3185c0ba6d3156ec66c6503da/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/782e4ea3185c0ba6d3156ec66c6503da.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 2
+        }
+      ]
+    },
+    {
+      "category": "Tostadas",
+      "items": [
+        {
+          "name": "Tostadas de Aguacate y Huevo",
+          "price": "9,00 €",
+          "description": "",
+          "image": "assets/products-hq/d1421b2dfff4c12c99dad2d10a81931a.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/d1421b2dfff4c12c99dad2d10a81931a/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/d1421b2dfff4c12c99dad2d10a81931a.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Tostadas de Tomate y Aceite",
+          "price": "6,90 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-0.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Clásicos",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": "2,65 €",
+          "description": "",
+          "image": "assets/products-hq/8e75e53050201c7eb7d18679e5f56fd2.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/8e75e53050201c7eb7d18679e5f56fd2/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/8e75e53050201c7eb7d18679e5f56fd2.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Doble Espresso",
+          "price": "2,95 €",
+          "description": "",
+          "image": "assets/products-hq/92d7eb2b8256f43010c0cb5fcbcc4cdb.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/92d7eb2b8256f43010c0cb5fcbcc4cdb/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/92d7eb2b8256f43010c0cb5fcbcc4cdb.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Café con Leche",
+          "price": "3,25 €",
+          "description": "",
+          "image": "assets/products-hq/25fc968696dd0c6150d4956c203bf599.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/25fc968696dd0c6150d4956c203bf599/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/25fc968696dd0c6150d4956c203bf599.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Americano",
+          "price": "2,85 €",
+          "description": "",
+          "image": "assets/products-hq/0957717ad3340617d36d726d8f9e96d0.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/0957717ad3340617d36d726d8f9e96d0/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/0957717ad3340617d36d726d8f9e96d0.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Flat White",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/c3353364c661ab4cf766c2baf3108eb7.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/c3353364c661ab4cf766c2baf3108eb7/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/c3353364c661ab4cf766c2baf3108eb7.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Latte",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/32b44b6224b4bd4c7fb3a01c6a4f91a2.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/32b44b6224b4bd4c7fb3a01c6a4f91a2/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/32b44b6224b4bd4c7fb3a01c6a4f91a2.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Cappuccino",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/5cec1a657eae14b6c84c2d745b029b04.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/5cec1a657eae14b6c84c2d745b029b04/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/5cec1a657eae14b6c84c2d745b029b04.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Cold Brew",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/d1beaaca7a8ff93ea2c1554d47af3031.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/d1beaaca7a8ff93ea2c1554d47af3031/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/d1beaaca7a8ff93ea2c1554d47af3031.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Vanilla Cloud Cold Brew",
+          "price": "5,10 €",
+          "description": "",
+          "image": "assets/products-hq/d1beaaca7a8ff93ea2c1554d47af3031.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/d1beaaca7a8ff93ea2c1554d47af3031/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/d1beaaca7a8ff93ea2c1554d47af3031.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Iced Latte",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/55bfb6088f09c9019cc838a8bd9b4817.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/55bfb6088f09c9019cc838a8bd9b4817/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/55bfb6088f09c9019cc838a8bd9b4817.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Frappé",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/aa3dde2d32b5c3b7967b9b7ba4cdcc24.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/aa3dde2d32b5c3b7967b9b7ba4cdcc24/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/aa3dde2d32b5c3b7967b9b7ba4cdcc24.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Smoothies Proteicos",
+      "items": [
+        {
+          "name": "Smoothie Peanut Banana",
+          "price": "8,65 €",
+          "description": "",
+          "image": "assets/products-hq/f36b199766418f16b7808cb24d1975c4.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/f36b199766418f16b7808cb24d1975c4/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/f36b199766418f16b7808cb24d1975c4.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Smoothie Berry Protein",
+          "price": "8,65 €",
+          "description": "",
+          "image": "assets/products-hq/2b7bad4c5428d1f38cf4a68d017aa1df.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/2b7bad4c5428d1f38cf4a68d017aa1df/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/2b7bad4c5428d1f38cf4a68d017aa1df.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Smoothie Tropical Protein",
+          "price": "8,65 €",
+          "description": "",
+          "image": "assets/products-hq/780ef4d0d3e42d549858ab8be978da6a.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/780ef4d0d3e42d549858ab8be978da6a/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/780ef4d0d3e42d549858ab8be978da6a.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Smoothie Avocado Protein",
+          "price": "8,65 €",
+          "description": "",
+          "image": "assets/products-hq/4ea1ede073bffc495508d6875905bb62.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/4ea1ede073bffc495508d6875905bb62/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/4ea1ede073bffc495508d6875905bb62.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Limonadas Frescas",
+      "items": [
+        {
+          "name": "Limonada de Menta y Limón",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/8a56d41fdbf1ff065dc0fb7d33078548.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/8a56d41fdbf1ff065dc0fb7d33078548/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/8a56d41fdbf1ff065dc0fb7d33078548.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Limonada de Jengibre",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/8a56d41fdbf1ff065dc0fb7d33078548.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/8a56d41fdbf1ff065dc0fb7d33078548/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/8a56d41fdbf1ff065dc0fb7d33078548.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Limonada de Mango",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/40b16eca5073877367778882fc957ffd.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/40b16eca5073877367778882fc957ffd/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/40b16eca5073877367778882fc957ffd.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Agua de Jamaica",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/84553333d2e7f72cdf73cda23aa4b85f.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/84553333d2e7f72cdf73cda23aa4b85f/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/84553333d2e7f72cdf73cda23aa4b85f.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Agua de Coco",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/9858a4a052182939479079b2768d75a0.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/9858a4a052182939479079b2768d75a0/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/9858a4a052182939479079b2768d75a0.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Pastelería",
+      "items": [
+        {
+          "name": "Banana bread",
+          "price": "5,18 €",
+          "description": "",
+          "image": "assets/products-hq/7a7b053798658bc0ea8e0948391ef669.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/7a7b053798658bc0ea8e0948391ef669/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/7a7b053798658bc0ea8e0948391ef669.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Cookie",
+          "price": "4,00 €",
+          "description": "",
+          "image": "assets/products-hq/98756c309155be0465ae6b10afc02b60.webp",
+          "sourceImage": "https://tb-static.uber.com/prod/image-proc/processed_images/98756c309155be0465ae6b10afc02b60/a1681d67ebe55c76c3af5f401619c278.jpeg",
+          "originalImage": "assets/products/98756c309155be0465ae6b10afc02b60.jpg",
+          "imageKind": "recreated",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Pasteles Individuales",
+          "price": "5,75 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-1.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Granola Snack",
+          "price": "8,60 €",
+          "description": "La granola es sin gluten. Lleva pipa de calabaza, girasol, nueces, almendras, cacahuetes y anacardos.",
+          "image": "assets/products-hq/illustration-2.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Chupitos de Bienestar",
+      "items": [
+        {
+          "name": "Immune Shot",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-3.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Retinol Shot",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-4.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Detox Shot",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-5.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        }
+      ]
+    },
+    {
+      "category": "Frutas Frescas",
+      "items": [
+        {
+          "name": "Mix de Frutas",
+          "price": "8,65 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-6.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        },
+        {
+          "name": "Zumo de Naranja Natural",
+          "price": "4,60 €",
+          "description": "",
+          "image": "assets/products-hq/illustration-7.webp",
+          "sourceImage": null,
+          "imageKind": "illustration",
+          "imageOffsetX": 0
+        }
+      ]
+    }
+  ]
+}
