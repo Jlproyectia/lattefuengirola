@@ -60,3 +60,9 @@ html{scroll-padding-top:100px}
 @media(max-width:650px){.scroll-header{height:114px;padding:9px 18px 10px;grid-template-columns:1fr 1fr;gap:8px 12px}.scroll-brand{grid-row:1;grid-column:1/-1;width:105px}.scroll-brand img{width:105px}.scroll-brand .instagram-link{left:calc(100% + 12px)}.scroll-menu,.scroll-directions{grid-row:2;justify-self:stretch;min-height:38px;font-size:14px;padding:0 12px}.scroll-menu{grid-column:1}.scroll-directions{grid-column:2}html{scroll-padding-top:130px}}
 .scroll-header{background:#302013;backdrop-filter:none}
 .ui-arrow{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.18em;flex-shrink:0}.reviews-controls>button{display:grid;place-items:center}.reviews-controls .ui-arrow{width:25px;height:25px}
+/* Slide the opaque header into view without changing page layout. */
+.scroll-header{transform:translateY(-105%);visibility:hidden;pointer-events:none;transition:transform .42s cubic-bezier(.22,.68,.2,1),visibility 0s .42s;will-change:transform}
+.scroll-header.is-visible{transform:translateY(0);visibility:visible;pointer-events:auto;transition-delay:0s}
+.reels-controls>button{display:grid;place-items:center;flex-shrink:0;border-color:#d8bc9699;color:#f8efdf}.reels-controls .ui-arrow{width:22px;height:22px}.reels-controls{gap:25px}.reels-dots{flex-wrap:wrap;justify-content:center}.reel-card{cursor:default}.reels-track{overscroll-behavior-x:contain}
+@media(max-width:650px){.reels-controls{gap:16px}.reels-dots{gap:9px}.reels-controls>button{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){.scroll-header{transition:none}}
