@@ -1,0 +1,12 @@
+.git
+.vercel
+output
+dist
+node_modules
+.env*
+website/designs*
+website/propuestas*.html
+website/*-images.cjs
+website/*.log
+website/assets/products-hq/*.png
+website/assets/reels/*-0.mp4
